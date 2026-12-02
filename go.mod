@@ -5,7 +5,7 @@ go 1.27.0
 toolchain go1.27.4
 
 require (
-	github.com/palantir/conjure-go-runtime/v3 v3.37.0
+	github.com/palantir/conjure-go-runtime/v3 v3.38.0
 	github.com/palantir/pkg/retry v1.3.0
 	github.com/palantir/witchcraft-go-error v1.52.0
 	github.com/palantir/witchcraft-go-logging v1.76.0
