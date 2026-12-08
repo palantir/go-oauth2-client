@@ -2,7 +2,7 @@ module github.com/palantir/go-oauth2-client/v3
 
 go 1.27.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/palantir/conjure-go-runtime/v3 v3.38.0
