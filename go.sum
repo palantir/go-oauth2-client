@@ -19,8 +19,8 @@ github.com/palantir/conjure-go-runtime/v3 v3.38.0 h1:wLRyAoGbT6qmiAiZAJUALmRGiJL
 github.com/palantir/conjure-go-runtime/v3 v3.38.0/go.mod h1:J79i0CeXhJCJ7sCPLvr5QPoj788AdW1ck9yfJgXdLT4=
 github.com/palantir/go-metrics v1.1.1 h1:YL/UmptBjrC6iSCTVr7vfuIcjL0M359Da3/gBGNny10=
 github.com/palantir/go-metrics v1.1.1/go.mod h1:fRkuipBnsI4nD8Vd9UNcrUJvD8Y0wOJMSbicygcBrGs=
-github.com/palantir/pkg v1.3.0 h1:v3n/nDkdNQjwASw9CoC5ur1ghpHT44mOmQ+bavVR3pk=
-github.com/palantir/pkg v1.3.0/go.mod h1:qB+RCNzPSp4oF6fjtZNdN6ygAjwKCCblfWgg8N/9abA=
+github.com/palantir/pkg v1.4.0 h1:ftQ+tA5IKi6CRTMRDvd22ASJBqTZMgq/inMoUX3sqbI=
+github.com/palantir/pkg v1.4.0/go.mod h1:Uh49K41jSCVXcWhC/5ccr5PpWgcZXqF9L/aEvGZEKUE=
 github.com/palantir/pkg/bytesbuffers v1.3.0 h1:0cjgt0T2f0dYbKOv1H2Q9vE8rVhyB++WZfdAXNXWieg=
 github.com/palantir/pkg/bytesbuffers v1.3.0/go.mod h1:D4BwQZu3lngNbtE5tqYFduh6D40i8VSnpr7PcCZ8Th8=
 github.com/palantir/pkg/datetime v1.5.0 h1:+Oapq+EGX4dZtjfLqrNRwA5C1AHRdojXOXm7SiJdMH4=
